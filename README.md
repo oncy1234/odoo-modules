@@ -1,6 +1,6 @@
 # Odoo 19 modules
 
-Twenty-three modules I built for Odoo 19 and sell on the Odoo Apps Store. Each one covers a piece of the paperwork that normally lives in spreadsheets, WhatsApp messages and notebooks: warranties, instalments, purchase orders, gate passes, cash drawers, licences, staff documents, site handovers.
+Twenty-four modules I built for Odoo 19 and sell on the Odoo Apps Store. Each one covers a piece of the paperwork that normally lives in spreadsheets, WhatsApp messages and notebooks: warranties, instalments, purchase orders, gate passes, cash drawers, licences, staff documents, site handovers.
 
 The source is private. The link on each module goes to its store page, which is where it is bought, installed and updated.
 
@@ -113,6 +113,14 @@ A round per location or category, one line per asset, a result for each, excepti
 Cheques received and issued with their due dates, the customer or vendor behind each, deposit, clear and bounce states, and a board of what falls due this week.
 
 ![Postdated Cheque Register](screenshots/postdated_cheque_register.png)
+
+### [Equipment Rental Contracts](https://apps.odoo.com/apps/modules/19.0/equipment_hire_contract) · $52.46
+
+*Out on hire, back late, or back damaged*
+
+Rental contracts by the day, week or month with a started period charged, a deposit taken at handover, late days charged from the agreed return date, a condition and a damage charge on return, and one total that adds all of it up.
+
+![Equipment Rental Contracts](screenshots/equipment_hire_contract.png)
 
 ## Property
 
