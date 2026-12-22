@@ -1,6 +1,6 @@
 # Odoo 19 modules
 
-Fourteen modules I built for Odoo 19 and sell on the Odoo Apps Store. Each one covers a piece of the paperwork that normally lives in spreadsheets, WhatsApp messages and notebooks: warranties, instalments, purchase orders, gate passes, cash drawers, licences, staff documents, site handovers.
+Twenty-three modules I built for Odoo 19 and sell on the Odoo Apps Store. Each one covers a piece of the paperwork that normally lives in spreadsheets, WhatsApp messages and notebooks: warranties, instalments, purchase orders, gate passes, cash drawers, licences, staff documents, site handovers.
 
 The source is private. The link on each module goes to its store page, which is where it is bought, installed and updated.
 
@@ -21,6 +21,22 @@ Register every unit you sell, and the counter can tell a customer in seconds whe
 Sell on instalments, hand the customer a printed schedule, and give the collector one sheet a day showing who owes what and what is late.
 
 ![Instalment Sales & Collection Sheet](screenshots/instalment_collection.png)
+
+### [Customer Credit Hold](https://apps.odoo.com/apps/modules/19.0/customer_credit_hold) · $41.76
+
+*The credit limit that stops the order*
+
+A limit per customer, a warning or a block when a new order takes them past it, a manager override with a reason kept on the order, and a watch list of everyone near or over their limit.
+
+![Customer Credit Hold](screenshots/customer_credit_hold.png)
+
+### [Consignment Trust Stock](https://apps.odoo.com/apps/modules/19.0/consignment_trust_stock) · $47.11
+
+*Stock you hold but do not own*
+
+Goods taken on consignment from a supplier or a partner, what was sold from each placement, the owner's share, and the settlement due to the consignor at the end of the period.
+
+![Consignment Trust Stock](screenshots/consignment_trust_stock.png)
 
 ## Buying, stock and deliveries
 
@@ -56,6 +72,14 @@ Record what actually arrived against the receipt, work out what it is worth, and
 
 ![Receipt Discrepancy & Vendor Claim](screenshots/receipt_discrepancy_claim.png)
 
+### [Batch Expiry Watch](https://apps.odoo.com/apps/modules/19.0/batch_expiry_watch) · $41.76
+
+*What expires soon, before it expires*
+
+Lot and expiry dates recorded against receipts, a watch list of every batch inside the warning window, and a per-warehouse view of what has to move first.
+
+![Batch Expiry Watch](screenshots/batch_expiry_watch.png)
+
 ## Cash and assets
 
 ### [Cashier Shift Cash Count](https://apps.odoo.com/apps/modules/19.0/cashier_shift_count) · $34.05
@@ -81,6 +105,14 @@ Give each custodian a cash float, record every expense against it, and know at a
 A round per location or category, one line per asset, a result for each, exceptions listed on their own, and a count sheet that prints with a signature line.
 
 ![Asset Verification Rounds](screenshots/asset_verification_rounds.png)
+
+### [Postdated Cheque Register](https://apps.odoo.com/apps/modules/19.0/postdated_cheque_register) · $47.11
+
+*The cheques you are holding, and the ones you wrote*
+
+Cheques received and issued with their due dates, the customer or vendor behind each, deposit, clear and bounce states, and a board of what falls due this week.
+
+![Postdated Cheque Register](screenshots/postdated_cheque_register.png)
 
 ## Property
 
@@ -118,6 +150,14 @@ An employment contract with an end date. A national ID that expires. A medical i
 
 ![Employee Document Tracker](screenshots/employee_document_tracker.png)
 
+### [Labour Daily Wage](https://apps.odoo.com/apps/modules/19.0/labour_daily_wage) · $47.11
+
+*Daily wages, attendance, and what the week costs*
+
+Day-rate labour on attendance instead of a monthly contract: the days worked, the rate, the overtime, and a weekly sheet that totals each worker.
+
+![Labour Daily Wage](screenshots/labour_daily_wage.png)
+
 ## Projects and sites
 
 ### [Site Handover Log](https://apps.odoo.com/apps/modules/19.0/site_handover_log) · $29.98
@@ -127,6 +167,38 @@ An employment contract with an end date. A national ID that expires. A medical i
 A checklist by area, the snags found on the walk, who fixes each one and by when, and a signed pack at the end. No clipboard left on a dashboard.
 
 ![Site Handover Log](screenshots/site_handover_log.png)
+
+### [Fleet Trip Log](https://apps.odoo.com/apps/modules/19.0/fleet_trip_log) · $41.76
+
+*Every trip a vehicle makes, with the driver and the odometer*
+
+Trip sheets per vehicle: the driver, the route, the start and end odometer, the distance, the fuel, and what the trip cost.
+
+![Fleet Trip Log](screenshots/fleet_trip_log.png)
+
+### [Field Visit Coverage](https://apps.odoo.com/apps/modules/19.0/field_visit_coverage) · $36.40
+
+*Who was visited, and who was missed*
+
+Visits planned per customer or per area, each one recorded with what happened, and a coverage view that shows who was seen this cycle and who slipped.
+
+![Field Visit Coverage](screenshots/field_visit_coverage.png)
+
+### [Workshop Job Card](https://apps.odoo.com/apps/modules/19.0/workshop_job_card) · $52.46
+
+*Every vehicle in the workshop, on a job card*
+
+A job card per vehicle with the reported fault, the work lines, the parts and labour, the technician, and the state of the job from reception to handover.
+
+![Workshop Job Card](screenshots/workshop_job_card.png)
+
+### [Subcontract Progress Billing](https://apps.odoo.com/apps/modules/19.0/subcontract_progress_billing) · $63.17
+
+*Bill the subcontractor for what is actually built*
+
+Progress measured against the subcontract value, the percentage certified, retention held back, and the claim for the period with its arithmetic on one page.
+
+![Subcontract Progress Billing](screenshots/subcontract_progress_billing.png)
 
 ---
 
